@@ -1,0 +1,15 @@
+# SmartTemperature Rövid Dokumentáció
+
+Node-ok:
+- temperature_sensor (publisher)
+- temperature_monitor (subscriber)
+
+Topic:
+- /temperature : Float32, hőmérséklet adatok
+
+Funkció:
+- temperature_sensor: véletlenszerű hőmérséklet generálása (18-30°C)
+- temperature_monitor: figyelés, figyelmeztetés ha <19°C vagy >28°C
+
+Launch:
+- smart_temperature_launch.py: mindkét node elindítása egyszerre
